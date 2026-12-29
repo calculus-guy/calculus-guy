@@ -7,7 +7,7 @@
 -->
 
 <!-- ===================== HERO ===================== -->
-<div align="center"> 
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:2f4bd6&height=220&section=header&text=Abdul-Lateef%20Sakariyau&fontSize=42&fontColor=ffffff&fontAlignY=34&desc=Senior%20Software%20Engineer%20%E2%80%94%20Backend%20%2F%20Mobile&descSize=18&descAlignY=56" width="100%" alt="Abdul-Lateef Sakariyau" />
 
